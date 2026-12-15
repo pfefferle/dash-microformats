@@ -9,7 +9,7 @@ The search finds the formats and their properties. For the newer version see [da
 ## Installing
 
 Open the preferences of Dash, switch to `Downloads`, click `+` and enter the feed URL
-`https://raw.githubusercontent.com/pfefferle/dash-microformats/master/microformats.xml`.
+`https://raw.githubusercontent.com/pfefferle/dash-microformats/main/microformats.xml`.
 
 ## Build
 
@@ -21,7 +21,7 @@ New profiles are added automatically, if they are linked in the [wiki](https://m
 
 ## Release
 
-Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the latest profiles, creates the GitHub release and updates `microformats.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
+Run the "Release docset" workflow on the `main` branch and enter the new version. It builds the docset from the latest profiles, creates the GitHub release and updates `microformats.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
 
 ## Licenses
 
